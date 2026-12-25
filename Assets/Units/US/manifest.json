@@ -1,0 +1,161 @@
+[
+ {
+  "id": "US_Land_M1A2_Abrams",
+  "faction": "United States",
+  "category": "Land",
+  "name": "M1A2 Abrams",
+  "role": "Main battle tank",
+  "length_m": 10.4,
+  "width_m": 3.8,
+  "height_m": 4.4,
+  "triangles": 9096,
+  "movable_parts": [
+   "Turret",
+   "Barrel"
+  ],
+  "glb": "models/US/glb/US_Land_M1A2_Abrams.glb",
+  "fbx": "models/US/fbx/US_Land_M1A2_Abrams.fbx"
+ },
+ {
+  "id": "US_Land_M142_HIMARS",
+  "faction": "United States",
+  "category": "Land",
+  "name": "M142 HIMARS",
+  "role": "Rocket artillery",
+  "length_m": 7.0,
+  "width_m": 3.0,
+  "height_m": 4.9,
+  "triangles": 3828,
+  "movable_parts": [
+   "Turret",
+   "Launcher"
+  ],
+  "glb": "models/US/glb/US_Land_M142_HIMARS.glb",
+  "fbx": "models/US/fbx/US_Land_M142_HIMARS.fbx"
+ },
+ {
+  "id": "US_Land_MSHORAD_Stryker",
+  "faction": "United States",
+  "category": "Land",
+  "name": "M-SHORAD Stryker",
+  "role": "Mobile anti-air",
+  "length_m": 7.0,
+  "width_m": 2.9,
+  "height_m": 3.7,
+  "triangles": 6652,
+  "movable_parts": [
+   "Turret",
+   "Barrel",
+   "Missiles"
+  ],
+  "glb": "models/US/glb/US_Land_MSHORAD_Stryker.glb",
+  "fbx": "models/US/fbx/US_Land_MSHORAD_Stryker.fbx"
+ },
+ {
+  "id": "US_Sea_ArleighBurke",
+  "faction": "United States",
+  "category": "Sea",
+  "name": "Arleigh Burke",
+  "role": "Destroyer",
+  "length_m": 155.0,
+  "width_m": 20.0,
+  "height_m": 42.5,
+  "triangles": 12356,
+  "movable_parts": [
+   "PropL",
+   "PropR",
+   "Gun1",
+   "Barrel1",
+   "CIWS1",
+   "CIWS2"
+  ],
+  "glb": "models/US/glb/US_Sea_ArleighBurke.glb",
+  "fbx": "models/US/fbx/US_Sea_ArleighBurke.fbx"
+ },
+ {
+  "id": "US_Sea_FordCarrier",
+  "faction": "United States",
+  "category": "Sea",
+  "name": "Gerald R. Ford",
+  "role": "Supercarrier",
+  "length_m": 330.0,
+  "width_m": 81.0,
+  "height_m": 67.2,
+  "triangles": 8012,
+  "movable_parts": [
+   "PropL",
+   "PropR",
+   "CIWS1",
+   "CIWS2",
+   "CIWS3"
+  ],
+  "glb": "models/US/glb/US_Sea_FordCarrier.glb",
+  "fbx": "models/US/fbx/US_Sea_FordCarrier.fbx"
+ },
+ {
+  "id": "US_Air_F22_Raptor",
+  "faction": "United States",
+  "category": "Air",
+  "name": "F-22 Raptor",
+  "role": "Air superiority fighter",
+  "length_m": 18.3,
+  "width_m": 13.6,
+  "height_m": 3.9,
+  "triangles": 1244,
+  "movable_parts": [],
+  "glb": "models/US/glb/US_Air_F22_Raptor.glb",
+  "fbx": "models/US/fbx/US_Air_F22_Raptor.fbx"
+ },
+ {
+  "id": "US_Air_AH64E_Apache",
+  "faction": "United States",
+  "category": "Air",
+  "name": "AH-64E Apache",
+  "role": "Attack helicopter",
+  "length_m": 18.2,
+  "width_m": 14.6,
+  "height_m": 5.5,
+  "triangles": 5020,
+  "movable_parts": [
+   "MainRotor",
+   "TailRotor",
+   "Turret"
+  ],
+  "glb": "models/US/glb/US_Air_AH64E_Apache.glb",
+  "fbx": "models/US/fbx/US_Air_AH64E_Apache.fbx"
+ },
+ {
+  "id": "US_Super_ThorUplink",
+  "faction": "United States",
+  "category": "Super",
+  "name": "Thor Uplink",
+  "role": "Super weapon",
+  "length_m": 36.9,
+  "width_m": 36.9,
+  "height_m": 20.5,
+  "triangles": 7364,
+  "movable_parts": [
+   "Azimuth",
+   "Dish"
+  ],
+  "glb": "models/US/glb/US_Super_ThorUplink.glb",
+  "fbx": "models/US/fbx/US_Super_ThorUplink.fbx"
+ },
+ {
+  "id": "US_Super_ThorSatellite",
+  "faction": "United States",
+  "category": "Super",
+  "name": "Thor Satellite",
+  "role": "Super weapon payload",
+  "length_m": 10.6,
+  "width_m": 34.7,
+  "height_m": 11.8,
+  "triangles": 3428,
+  "movable_parts": [
+   "SolarL",
+   "SolarR"
+  ],
+  "glb": "models/US/glb/US_Super_ThorSatellite.glb",
+  "fbx": "models/US/fbx/US_Super_ThorSatellite.fbx"
+ }
+]

@@ -1,0 +1,145 @@
+[
+ {
+  "id": "Russia_Land_T90M",
+  "faction": "Russia",
+  "category": "Land",
+  "name": "T-90M Proryv",
+  "role": "Main battle tank",
+  "length_m": 10.3,
+  "width_m": 3.9,
+  "height_m": 4.1,
+  "triangles": 8444,
+  "movable_parts": [
+   "Turret",
+   "Barrel"
+  ],
+  "glb": "models/Russia/glb/Russia_Land_T90M.glb",
+  "fbx": "models/Russia/fbx/Russia_Land_T90M.fbx"
+ },
+ {
+  "id": "Russia_Land_TOS1A",
+  "faction": "Russia",
+  "category": "Land",
+  "name": "TOS-1A",
+  "role": "Thermobaric rockets",
+  "length_m": 6.9,
+  "width_m": 3.7,
+  "height_m": 4.4,
+  "triangles": 8096,
+  "movable_parts": [
+   "Turret",
+   "Launcher"
+  ],
+  "glb": "models/Russia/glb/Russia_Land_TOS1A.glb",
+  "fbx": "models/Russia/fbx/Russia_Land_TOS1A.fbx"
+ },
+ {
+  "id": "Russia_Land_PantsirS1",
+  "faction": "Russia",
+  "category": "Land",
+  "name": "Pantsir-S1",
+  "role": "Mobile anti-air",
+  "length_m": 9.6,
+  "width_m": 4.2,
+  "height_m": 4.6,
+  "triangles": 5528,
+  "movable_parts": [
+   "Turret",
+   "Radar",
+   "Weapons"
+  ],
+  "glb": "models/Russia/glb/Russia_Land_PantsirS1.glb",
+  "fbx": "models/Russia/fbx/Russia_Land_PantsirS1.fbx"
+ },
+ {
+  "id": "Russia_Sea_KirovBattlecruiser",
+  "faction": "Russia",
+  "category": "Sea",
+  "name": "Kirov",
+  "role": "Battlecruiser",
+  "length_m": 252.0,
+  "width_m": 28.5,
+  "height_m": 59.4,
+  "triangles": 15576,
+  "movable_parts": [
+   "PropL",
+   "PropR",
+   "CIWS1",
+   "Radar1",
+   "CIWS4",
+   "CIWS2",
+   "Radar2",
+   "CIWS7",
+   "CIWS5",
+   "Gun1",
+   "Barrel1"
+  ],
+  "glb": "models/Russia/glb/Russia_Sea_KirovBattlecruiser.glb",
+  "fbx": "models/Russia/fbx/Russia_Sea_KirovBattlecruiser.fbx"
+ },
+ {
+  "id": "Russia_Sea_YasenM",
+  "faction": "Russia",
+  "category": "Sea",
+  "name": "Yasen-M",
+  "role": "Attack submarine",
+  "length_m": 131.0,
+  "width_m": 22.8,
+  "height_m": 24.2,
+  "triangles": 2432,
+  "movable_parts": [
+   "Prop"
+  ],
+  "glb": "models/Russia/glb/Russia_Sea_YasenM.glb",
+  "fbx": "models/Russia/fbx/Russia_Sea_YasenM.fbx"
+ },
+ {
+  "id": "Russia_Air_Su57",
+  "faction": "Russia",
+  "category": "Air",
+  "name": "Su-57",
+  "role": "Stealth fighter",
+  "length_m": 20.1,
+  "width_m": 14.1,
+  "height_m": 3.6,
+  "triangles": 1752,
+  "movable_parts": [],
+  "glb": "models/Russia/glb/Russia_Air_Su57.glb",
+  "fbx": "models/Russia/fbx/Russia_Air_Su57.fbx"
+ },
+ {
+  "id": "Russia_Air_Ka52",
+  "faction": "Russia",
+  "category": "Air",
+  "name": "Ka-52 Alligator",
+  "role": "Attack helicopter",
+  "length_m": 15.6,
+  "width_m": 12.8,
+  "height_m": 4.1,
+  "triangles": 3520,
+  "movable_parts": [
+   "RotorLower",
+   "RotorUpper"
+  ],
+  "glb": "models/Russia/glb/Russia_Air_Ka52.glb",
+  "fbx": "models/Russia/fbx/Russia_Air_Ka52.fbx"
+ },
+ {
+  "id": "Russia_Super_PoseidonPen",
+  "faction": "Russia",
+  "category": "Super",
+  "name": "Poseidon Pen",
+  "role": "Super weapon",
+  "length_m": 43.0,
+  "width_m": 30.8,
+  "height_m": 15.7,
+  "triangles": 6824,
+  "movable_parts": [
+   "Radar",
+   "Gantry",
+   "Torpedo"
+  ],
+  "glb": "models/Russia/glb/Russia_Super_PoseidonPen.glb",
+  "fbx": "models/Russia/fbx/Russia_Super_PoseidonPen.fbx"
+ }
+]

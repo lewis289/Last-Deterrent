@@ -1,0 +1,142 @@
+[
+ {
+  "id": "China_Land_Type99A",
+  "faction": "China",
+  "category": "Land",
+  "name": "Type 99A",
+  "role": "Main battle tank",
+  "length_m": 10.3,
+  "width_m": 3.8,
+  "height_m": 4.2,
+  "triangles": 8112,
+  "movable_parts": [
+   "Turret",
+   "Barrel"
+  ],
+  "glb": "models/China/glb/China_Land_Type99A.glb",
+  "fbx": "models/China/fbx/China_Land_Type99A.fbx"
+ },
+ {
+  "id": "China_Land_PHL16",
+  "faction": "China",
+  "category": "Land",
+  "name": "PHL-16",
+  "role": "Rocket artillery",
+  "length_m": 12.0,
+  "width_m": 3.5,
+  "height_m": 7.3,
+  "triangles": 5220,
+  "movable_parts": [
+   "Turret",
+   "Launcher"
+  ],
+  "glb": "models/China/glb/China_Land_PHL16.glb",
+  "fbx": "models/China/fbx/China_Land_PHL16.fbx"
+ },
+ {
+  "id": "China_Land_PGL625",
+  "faction": "China",
+  "category": "Land",
+  "name": "PGL-625",
+  "role": "Mobile anti-air",
+  "length_m": 8.0,
+  "width_m": 3.2,
+  "height_m": 4.1,
+  "triangles": 6452,
+  "movable_parts": [
+   "Turret",
+   "Radar",
+   "Weapons"
+  ],
+  "glb": "models/China/glb/China_Land_PGL625.glb",
+  "fbx": "models/China/fbx/China_Land_PGL625.fbx"
+ },
+ {
+  "id": "China_Sea_Type055",
+  "faction": "China",
+  "category": "Sea",
+  "name": "Type 055",
+  "role": "Destroyer",
+  "length_m": 180.0,
+  "width_m": 21.0,
+  "height_m": 48.4,
+  "triangles": 14356,
+  "movable_parts": [
+   "PropL",
+   "PropR",
+   "Gun1",
+   "Barrel1",
+   "CIWS1",
+   "Radar1",
+   "CIWS2"
+  ],
+  "glb": "models/China/glb/China_Sea_Type055.glb",
+  "fbx": "models/China/fbx/China_Sea_Type055.fbx"
+ },
+ {
+  "id": "China_Sea_FujianCarrier",
+  "faction": "China",
+  "category": "Sea",
+  "name": "Fujian",
+  "role": "Supercarrier",
+  "length_m": 314.0,
+  "width_m": 79.1,
+  "height_m": 65.9,
+  "triangles": 8248,
+  "movable_parts": [
+   "PropL",
+   "PropR",
+   "Radar1",
+   "CIWS1",
+   "CIWS2",
+   "CIWS3"
+  ],
+  "glb": "models/China/glb/China_Sea_FujianCarrier.glb",
+  "fbx": "models/China/fbx/China_Sea_FujianCarrier.fbx"
+ },
+ {
+  "id": "China_Air_J20",
+  "faction": "China",
+  "category": "Air",
+  "name": "J-20",
+  "role": "Stealth fighter",
+  "length_m": 19.1,
+  "width_m": 13.2,
+  "height_m": 4.1,
+  "triangles": 1500,
+  "movable_parts": [],
+  "glb": "models/China/glb/China_Air_J20.glb",
+  "fbx": "models/China/fbx/China_Air_J20.fbx"
+ },
+ {
+  "id": "China_Air_GJ11",
+  "faction": "China",
+  "category": "Air",
+  "name": "GJ-11 Sharp Sword",
+  "role": "Stealth drone",
+  "length_m": 9.8,
+  "width_m": 14.0,
+  "height_m": 1.4,
+  "triangles": 832,
+  "movable_parts": [],
+  "glb": "models/China/glb/China_Air_GJ11.glb",
+  "fbx": "models/China/fbx/China_Air_GJ11.fbx"
+ },
+ {
+  "id": "China_Super_HurricaneHPM",
+  "faction": "China",
+  "category": "Super",
+  "name": "Hurricane Array",
+  "role": "Super weapon",
+  "length_m": 36.9,
+  "width_m": 36.9,
+  "height_m": 20.3,
+  "triangles": 8088,
+  "movable_parts": [
+   "Azimuth",
+   "Array"
+  ],
+  "glb": "models/China/glb/China_Super_HurricaneHPM.glb",
+  "fbx": "models/China/fbx/China_Super_HurricaneHPM.fbx"
+ }
+]

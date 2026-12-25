@@ -1,0 +1,137 @@
+[
+ {
+  "id": "Israel_Land_Merkava4",
+  "faction": "Israel",
+  "category": "Land",
+  "name": "Merkava Mk 4",
+  "role": "Main battle tank",
+  "length_m": 10.2,
+  "width_m": 4.0,
+  "height_m": 4.5,
+  "triangles": 9104,
+  "movable_parts": [
+   "Turret",
+   "Barrel"
+  ],
+  "glb": "models/Israel/glb/Israel_Land_Merkava4.glb",
+  "fbx": "models/Israel/fbx/Israel_Land_Merkava4.fbx"
+ },
+ {
+  "id": "Israel_Land_Roem155",
+  "faction": "Israel",
+  "category": "Land",
+  "name": "Ro'em 155 mm",
+  "role": "Wheeled howitzer",
+  "length_m": 14.2,
+  "width_m": 3.2,
+  "height_m": 5.3,
+  "triangles": 5068,
+  "movable_parts": [
+   "Turret",
+   "Barrel"
+  ],
+  "glb": "models/Israel/glb/Israel_Land_Roem155.glb",
+  "fbx": "models/Israel/fbx/Israel_Land_Roem155.fbx"
+ },
+ {
+  "id": "Israel_Land_IronDome",
+  "faction": "Israel",
+  "category": "Land",
+  "name": "Iron Dome",
+  "role": "Missile interceptor",
+  "length_m": 8.9,
+  "width_m": 3.1,
+  "height_m": 5.6,
+  "triangles": 5988,
+  "movable_parts": [
+   "Turret",
+   "Launcher"
+  ],
+  "glb": "models/Israel/glb/Israel_Land_IronDome.glb",
+  "fbx": "models/Israel/fbx/Israel_Land_IronDome.fbx"
+ },
+ {
+  "id": "Israel_Sea_Saar6",
+  "faction": "Israel",
+  "category": "Sea",
+  "name": "Sa'ar 6",
+  "role": "Corvette",
+  "length_m": 90.0,
+  "width_m": 13.2,
+  "height_m": 32.4,
+  "triangles": 9340,
+  "movable_parts": [
+   "PropL",
+   "PropR",
+   "Gun1",
+   "Barrel1",
+   "CIWS1",
+   "CIWS2"
+  ],
+  "glb": "models/Israel/glb/Israel_Sea_Saar6.glb",
+  "fbx": "models/Israel/fbx/Israel_Sea_Saar6.fbx"
+ },
+ {
+  "id": "Israel_Sea_Dolphin2",
+  "faction": "Israel",
+  "category": "Sea",
+  "name": "Dolphin 2",
+  "role": "Attack submarine",
+  "length_m": 69.6,
+  "width_m": 12.3,
+  "height_m": 13.1,
+  "triangles": 1996,
+  "movable_parts": [
+   "Prop"
+  ],
+  "glb": "models/Israel/glb/Israel_Sea_Dolphin2.glb",
+  "fbx": "models/Israel/fbx/Israel_Sea_Dolphin2.fbx"
+ },
+ {
+  "id": "Israel_Air_F35I_Adir",
+  "faction": "Israel",
+  "category": "Air",
+  "name": "F-35I Adir",
+  "role": "Stealth strike fighter",
+  "length_m": 15.1,
+  "width_m": 11.2,
+  "height_m": 3.7,
+  "triangles": 1804,
+  "movable_parts": [],
+  "glb": "models/Israel/glb/Israel_Air_F35I_Adir.glb",
+  "fbx": "models/Israel/fbx/Israel_Air_F35I_Adir.fbx"
+ },
+ {
+  "id": "Israel_Air_HeronTP",
+  "faction": "Israel",
+  "category": "Air",
+  "name": "Heron TP",
+  "role": "Armed recon drone",
+  "length_m": 15.9,
+  "width_m": 26.0,
+  "height_m": 3.7,
+  "triangles": 2244,
+  "movable_parts": [
+   "Prop"
+  ],
+  "glb": "models/Israel/glb/Israel_Air_HeronTP.glb",
+  "fbx": "models/Israel/fbx/Israel_Air_HeronTP.fbx"
+ },
+ {
+  "id": "Israel_Super_IronBeamCitadel",
+  "faction": "Israel",
+  "category": "Super",
+  "name": "Iron Beam Citadel",
+  "role": "Super weapon",
+  "length_m": 37.8,
+  "width_m": 32.8,
+  "height_m": 20.9,
+  "triangles": 6780,
+  "movable_parts": [
+   "Azimuth",
+   "Director"
+  ],
+  "glb": "models/Israel/glb/Israel_Super_IronBeamCitadel.glb",
+  "fbx": "models/Israel/fbx/Israel_Super_IronBeamCitadel.fbx"
+ }
+]

@@ -1,0 +1,144 @@
+[
+ {
+  "id": "Japan_Land_Type10",
+  "faction": "Japan",
+  "category": "Land",
+  "name": "Type 10",
+  "role": "Main battle tank",
+  "length_m": 9.9,
+  "width_m": 3.4,
+  "height_m": 4.2,
+  "triangles": 7760,
+  "movable_parts": [
+   "Turret",
+   "Barrel"
+  ],
+  "glb": "models/Japan/glb/Japan_Land_Type10.glb",
+  "fbx": "models/Japan/fbx/Japan_Land_Type10.fbx"
+ },
+ {
+  "id": "Japan_Land_Type16_MCV",
+  "faction": "Japan",
+  "category": "Land",
+  "name": "Type 16 MCV",
+  "role": "Wheeled gun carrier",
+  "length_m": 9.5,
+  "width_m": 3.1,
+  "height_m": 4.8,
+  "triangles": 6868,
+  "movable_parts": [
+   "Turret",
+   "Barrel"
+  ],
+  "glb": "models/Japan/glb/Japan_Land_Type16_MCV.glb",
+  "fbx": "models/Japan/fbx/Japan_Land_Type16_MCV.fbx"
+ },
+ {
+  "id": "Japan_Land_Type12_SSM",
+  "faction": "Japan",
+  "category": "Land",
+  "name": "Type 12 SSM",
+  "role": "Anti-ship missiles",
+  "length_m": 10.1,
+  "width_m": 3.1,
+  "height_m": 6.3,
+  "triangles": 5072,
+  "movable_parts": [
+   "Turret",
+   "Launcher"
+  ],
+  "glb": "models/Japan/glb/Japan_Land_Type12_SSM.glb",
+  "fbx": "models/Japan/fbx/Japan_Land_Type12_SSM.fbx"
+ },
+ {
+  "id": "Japan_Sea_Mogami",
+  "faction": "Japan",
+  "category": "Sea",
+  "name": "Mogami",
+  "role": "Stealth frigate",
+  "length_m": 133.0,
+  "width_m": 16.4,
+  "height_m": 42.3,
+  "triangles": 7820,
+  "movable_parts": [
+   "PropL",
+   "PropR",
+   "Gun1",
+   "Barrel1",
+   "CIWS1"
+  ],
+  "glb": "models/Japan/glb/Japan_Sea_Mogami.glb",
+  "fbx": "models/Japan/fbx/Japan_Sea_Mogami.fbx"
+ },
+ {
+  "id": "Japan_Sea_IzumoCarrier",
+  "faction": "Japan",
+  "category": "Sea",
+  "name": "Izumo",
+  "role": "Light carrier",
+  "length_m": 248.0,
+  "width_m": 47.6,
+  "height_m": 55.8,
+  "triangles": 10792,
+  "movable_parts": [
+   "PropL",
+   "PropR",
+   "Radar1",
+   "CIWS1",
+   "CIWS2",
+   "CIWS3"
+  ],
+  "glb": "models/Japan/glb/Japan_Sea_IzumoCarrier.glb",
+  "fbx": "models/Japan/fbx/Japan_Sea_IzumoCarrier.fbx"
+ },
+ {
+  "id": "Japan_Air_F2",
+  "faction": "Japan",
+  "category": "Air",
+  "name": "Mitsubishi F-2",
+  "role": "Strike fighter",
+  "length_m": 15.9,
+  "width_m": 11.1,
+  "height_m": 5.4,
+  "triangles": 2272,
+  "movable_parts": [],
+  "glb": "models/Japan/glb/Japan_Air_F2.glb",
+  "fbx": "models/Japan/fbx/Japan_Air_F2.fbx"
+ },
+ {
+  "id": "Japan_Air_V22_Osprey",
+  "faction": "Japan",
+  "category": "Air",
+  "name": "V-22 Osprey",
+  "role": "Tiltrotor transport",
+  "length_m": 16.8,
+  "width_m": 15.2,
+  "height_m": 7.7,
+  "triangles": 2624,
+  "movable_parts": [
+   "NacelleL",
+   "ProprotorL",
+   "NacelleR",
+   "ProprotorR"
+  ],
+  "glb": "models/Japan/glb/Japan_Air_V22_Osprey.glb",
+  "fbx": "models/Japan/fbx/Japan_Air_V22_Osprey.fbx"
+ },
+ {
+  "id": "Japan_Super_RailgunBattery",
+  "faction": "Japan",
+  "category": "Super",
+  "name": "Railgun Battery",
+  "role": "Super weapon",
+  "length_m": 46.5,
+  "width_m": 36.9,
+  "height_m": 19.4,
+  "triangles": 9480,
+  "movable_parts": [
+   "Turret",
+   "Barrel"
+  ],
+  "glb": "models/Japan/glb/Japan_Super_RailgunBattery.glb",
+  "fbx": "models/Japan/fbx/Japan_Super_RailgunBattery.fbx"
+ }
+]

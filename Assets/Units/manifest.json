@@ -1,0 +1,858 @@
+[
+ {
+  "id": "US_Land_M1A2_Abrams",
+  "faction": "United States",
+  "category": "Land",
+  "name": "M1A2 Abrams",
+  "role": "Main battle tank",
+  "length_m": 10.4,
+  "width_m": 3.8,
+  "height_m": 4.4,
+  "triangles": 9096,
+  "movable_parts": [
+   "Turret",
+   "Barrel"
+  ],
+  "glb": "models/US/glb/US_Land_M1A2_Abrams.glb",
+  "fbx": "models/US/fbx/US_Land_M1A2_Abrams.fbx"
+ },
+ {
+  "id": "US_Land_M142_HIMARS",
+  "faction": "United States",
+  "category": "Land",
+  "name": "M142 HIMARS",
+  "role": "Rocket artillery",
+  "length_m": 7.0,
+  "width_m": 3.0,
+  "height_m": 4.9,
+  "triangles": 3828,
+  "movable_parts": [
+   "Turret",
+   "Launcher"
+  ],
+  "glb": "models/US/glb/US_Land_M142_HIMARS.glb",
+  "fbx": "models/US/fbx/US_Land_M142_HIMARS.fbx"
+ },
+ {
+  "id": "US_Land_MSHORAD_Stryker",
+  "faction": "United States",
+  "category": "Land",
+  "name": "M-SHORAD Stryker",
+  "role": "Mobile anti-air",
+  "length_m": 7.0,
+  "width_m": 2.9,
+  "height_m": 3.7,
+  "triangles": 6652,
+  "movable_parts": [
+   "Turret",
+   "Barrel",
+   "Missiles"
+  ],
+  "glb": "models/US/glb/US_Land_MSHORAD_Stryker.glb",
+  "fbx": "models/US/fbx/US_Land_MSHORAD_Stryker.fbx"
+ },
+ {
+  "id": "US_Sea_ArleighBurke",
+  "faction": "United States",
+  "category": "Sea",
+  "name": "Arleigh Burke",
+  "role": "Destroyer",
+  "length_m": 155.0,
+  "width_m": 20.0,
+  "height_m": 42.5,
+  "triangles": 12356,
+  "movable_parts": [
+   "PropL",
+   "PropR",
+   "Gun1",
+   "Barrel1",
+   "CIWS1",
+   "CIWS2"
+  ],
+  "glb": "models/US/glb/US_Sea_ArleighBurke.glb",
+  "fbx": "models/US/fbx/US_Sea_ArleighBurke.fbx"
+ },
+ {
+  "id": "US_Sea_FordCarrier",
+  "faction": "United States",
+  "category": "Sea",
+  "name": "Gerald R. Ford",
+  "role": "Supercarrier",
+  "length_m": 330.0,
+  "width_m": 81.0,
+  "height_m": 67.2,
+  "triangles": 8012,
+  "movable_parts": [
+   "PropL",
+   "PropR",
+   "CIWS1",
+   "CIWS2",
+   "CIWS3"
+  ],
+  "glb": "models/US/glb/US_Sea_FordCarrier.glb",
+  "fbx": "models/US/fbx/US_Sea_FordCarrier.fbx"
+ },
+ {
+  "id": "US_Air_F22_Raptor",
+  "faction": "United States",
+  "category": "Air",
+  "name": "F-22 Raptor",
+  "role": "Air superiority fighter",
+  "length_m": 18.3,
+  "width_m": 13.6,
+  "height_m": 3.9,
+  "triangles": 1244,
+  "movable_parts": [],
+  "glb": "models/US/glb/US_Air_F22_Raptor.glb",
+  "fbx": "models/US/fbx/US_Air_F22_Raptor.fbx"
+ },
+ {
+  "id": "US_Air_AH64E_Apache",
+  "faction": "United States",
+  "category": "Air",
+  "name": "AH-64E Apache",
+  "role": "Attack helicopter",
+  "length_m": 18.2,
+  "width_m": 14.6,
+  "height_m": 5.5,
+  "triangles": 5020,
+  "movable_parts": [
+   "MainRotor",
+   "TailRotor",
+   "Turret"
+  ],
+  "glb": "models/US/glb/US_Air_AH64E_Apache.glb",
+  "fbx": "models/US/fbx/US_Air_AH64E_Apache.fbx"
+ },
+ {
+  "id": "US_Super_ThorUplink",
+  "faction": "United States",
+  "category": "Super",
+  "name": "Thor Uplink",
+  "role": "Super weapon",
+  "length_m": 36.9,
+  "width_m": 36.9,
+  "height_m": 20.5,
+  "triangles": 7364,
+  "movable_parts": [
+   "Azimuth",
+   "Dish"
+  ],
+  "glb": "models/US/glb/US_Super_ThorUplink.glb",
+  "fbx": "models/US/fbx/US_Super_ThorUplink.fbx"
+ },
+ {
+  "id": "US_Super_ThorSatellite",
+  "faction": "United States",
+  "category": "Super",
+  "name": "Thor Satellite",
+  "role": "Super weapon payload",
+  "length_m": 10.6,
+  "width_m": 34.7,
+  "height_m": 11.8,
+  "triangles": 3428,
+  "movable_parts": [
+   "SolarL",
+   "SolarR"
+  ],
+  "glb": "models/US/glb/US_Super_ThorSatellite.glb",
+  "fbx": "models/US/fbx/US_Super_ThorSatellite.fbx"
+ },
+ {
+  "id": "Russia_Land_T90M",
+  "faction": "Russia",
+  "category": "Land",
+  "name": "T-90M Proryv",
+  "role": "Main battle tank",
+  "length_m": 10.3,
+  "width_m": 3.9,
+  "height_m": 4.1,
+  "triangles": 8444,
+  "movable_parts": [
+   "Turret",
+   "Barrel"
+  ],
+  "glb": "models/Russia/glb/Russia_Land_T90M.glb",
+  "fbx": "models/Russia/fbx/Russia_Land_T90M.fbx"
+ },
+ {
+  "id": "Russia_Land_TOS1A",
+  "faction": "Russia",
+  "category": "Land",
+  "name": "TOS-1A",
+  "role": "Thermobaric rockets",
+  "length_m": 6.9,
+  "width_m": 3.7,
+  "height_m": 4.4,
+  "triangles": 8096,
+  "movable_parts": [
+   "Turret",
+   "Launcher"
+  ],
+  "glb": "models/Russia/glb/Russia_Land_TOS1A.glb",
+  "fbx": "models/Russia/fbx/Russia_Land_TOS1A.fbx"
+ },
+ {
+  "id": "Russia_Land_PantsirS1",
+  "faction": "Russia",
+  "category": "Land",
+  "name": "Pantsir-S1",
+  "role": "Mobile anti-air",
+  "length_m": 9.6,
+  "width_m": 4.2,
+  "height_m": 4.6,
+  "triangles": 5528,
+  "movable_parts": [
+   "Turret",
+   "Radar",
+   "Weapons"
+  ],
+  "glb": "models/Russia/glb/Russia_Land_PantsirS1.glb",
+  "fbx": "models/Russia/fbx/Russia_Land_PantsirS1.fbx"
+ },
+ {
+  "id": "Russia_Sea_KirovBattlecruiser",
+  "faction": "Russia",
+  "category": "Sea",
+  "name": "Kirov",
+  "role": "Battlecruiser",
+  "length_m": 252.0,
+  "width_m": 28.5,
+  "height_m": 59.4,
+  "triangles": 15576,
+  "movable_parts": [
+   "PropL",
+   "PropR",
+   "CIWS1",
+   "Radar1",
+   "CIWS4",
+   "CIWS2",
+   "Radar2",
+   "CIWS7",
+   "CIWS5",
+   "Gun1",
+   "Barrel1"
+  ],
+  "glb": "models/Russia/glb/Russia_Sea_KirovBattlecruiser.glb",
+  "fbx": "models/Russia/fbx/Russia_Sea_KirovBattlecruiser.fbx"
+ },
+ {
+  "id": "Russia_Sea_YasenM",
+  "faction": "Russia",
+  "category": "Sea",
+  "name": "Yasen-M",
+  "role": "Attack submarine",
+  "length_m": 131.0,
+  "width_m": 22.8,
+  "height_m": 24.2,
+  "triangles": 2432,
+  "movable_parts": [
+   "Prop"
+  ],
+  "glb": "models/Russia/glb/Russia_Sea_YasenM.glb",
+  "fbx": "models/Russia/fbx/Russia_Sea_YasenM.fbx"
+ },
+ {
+  "id": "Russia_Air_Su57",
+  "faction": "Russia",
+  "category": "Air",
+  "name": "Su-57",
+  "role": "Stealth fighter",
+  "length_m": 20.1,
+  "width_m": 14.1,
+  "height_m": 3.6,
+  "triangles": 1752,
+  "movable_parts": [],
+  "glb": "models/Russia/glb/Russia_Air_Su57.glb",
+  "fbx": "models/Russia/fbx/Russia_Air_Su57.fbx"
+ },
+ {
+  "id": "Russia_Air_Ka52",
+  "faction": "Russia",
+  "category": "Air",
+  "name": "Ka-52 Alligator",
+  "role": "Attack helicopter",
+  "length_m": 15.6,
+  "width_m": 12.8,
+  "height_m": 4.1,
+  "triangles": 3520,
+  "movable_parts": [
+   "RotorLower",
+   "RotorUpper"
+  ],
+  "glb": "models/Russia/glb/Russia_Air_Ka52.glb",
+  "fbx": "models/Russia/fbx/Russia_Air_Ka52.fbx"
+ },
+ {
+  "id": "Russia_Super_PoseidonPen",
+  "faction": "Russia",
+  "category": "Super",
+  "name": "Poseidon Pen",
+  "role": "Super weapon",
+  "length_m": 43.0,
+  "width_m": 30.8,
+  "height_m": 15.7,
+  "triangles": 6824,
+  "movable_parts": [
+   "Radar",
+   "Gantry",
+   "Torpedo"
+  ],
+  "glb": "models/Russia/glb/Russia_Super_PoseidonPen.glb",
+  "fbx": "models/Russia/fbx/Russia_Super_PoseidonPen.fbx"
+ },
+ {
+  "id": "Israel_Land_Merkava4",
+  "faction": "Israel",
+  "category": "Land",
+  "name": "Merkava Mk 4",
+  "role": "Main battle tank",
+  "length_m": 10.2,
+  "width_m": 4.0,
+  "height_m": 4.5,
+  "triangles": 9104,
+  "movable_parts": [
+   "Turret",
+   "Barrel"
+  ],
+  "glb": "models/Israel/glb/Israel_Land_Merkava4.glb",
+  "fbx": "models/Israel/fbx/Israel_Land_Merkava4.fbx"
+ },
+ {
+  "id": "Israel_Land_Roem155",
+  "faction": "Israel",
+  "category": "Land",
+  "name": "Ro'em 155 mm",
+  "role": "Wheeled howitzer",
+  "length_m": 14.2,
+  "width_m": 3.2,
+  "height_m": 5.3,
+  "triangles": 5068,
+  "movable_parts": [
+   "Turret",
+   "Barrel"
+  ],
+  "glb": "models/Israel/glb/Israel_Land_Roem155.glb",
+  "fbx": "models/Israel/fbx/Israel_Land_Roem155.fbx"
+ },
+ {
+  "id": "Israel_Land_IronDome",
+  "faction": "Israel",
+  "category": "Land",
+  "name": "Iron Dome",
+  "role": "Missile interceptor",
+  "length_m": 8.9,
+  "width_m": 3.1,
+  "height_m": 5.6,
+  "triangles": 5988,
+  "movable_parts": [
+   "Turret",
+   "Launcher"
+  ],
+  "glb": "models/Israel/glb/Israel_Land_IronDome.glb",
+  "fbx": "models/Israel/fbx/Israel_Land_IronDome.fbx"
+ },
+ {
+  "id": "Israel_Sea_Saar6",
+  "faction": "Israel",
+  "category": "Sea",
+  "name": "Sa'ar 6",
+  "role": "Corvette",
+  "length_m": 90.0,
+  "width_m": 13.2,
+  "height_m": 32.4,
+  "triangles": 9340,
+  "movable_parts": [
+   "PropL",
+   "PropR",
+   "Gun1",
+   "Barrel1",
+   "CIWS1",
+   "CIWS2"
+  ],
+  "glb": "models/Israel/glb/Israel_Sea_Saar6.glb",
+  "fbx": "models/Israel/fbx/Israel_Sea_Saar6.fbx"
+ },
+ {
+  "id": "Israel_Sea_Dolphin2",
+  "faction": "Israel",
+  "category": "Sea",
+  "name": "Dolphin 2",
+  "role": "Attack submarine",
+  "length_m": 69.6,
+  "width_m": 12.3,
+  "height_m": 13.1,
+  "triangles": 1996,
+  "movable_parts": [
+   "Prop"
+  ],
+  "glb": "models/Israel/glb/Israel_Sea_Dolphin2.glb",
+  "fbx": "models/Israel/fbx/Israel_Sea_Dolphin2.fbx"
+ },
+ {
+  "id": "Israel_Air_F35I_Adir",
+  "faction": "Israel",
+  "category": "Air",
+  "name": "F-35I Adir",
+  "role": "Stealth strike fighter",
+  "length_m": 15.1,
+  "width_m": 11.2,
+  "height_m": 3.7,
+  "triangles": 1804,
+  "movable_parts": [],
+  "glb": "models/Israel/glb/Israel_Air_F35I_Adir.glb",
+  "fbx": "models/Israel/fbx/Israel_Air_F35I_Adir.fbx"
+ },
+ {
+  "id": "Israel_Air_HeronTP",
+  "faction": "Israel",
+  "category": "Air",
+  "name": "Heron TP",
+  "role": "Armed recon drone",
+  "length_m": 15.9,
+  "width_m": 26.0,
+  "height_m": 3.7,
+  "triangles": 2244,
+  "movable_parts": [
+   "Prop"
+  ],
+  "glb": "models/Israel/glb/Israel_Air_HeronTP.glb",
+  "fbx": "models/Israel/fbx/Israel_Air_HeronTP.fbx"
+ },
+ {
+  "id": "Israel_Super_IronBeamCitadel",
+  "faction": "Israel",
+  "category": "Super",
+  "name": "Iron Beam Citadel",
+  "role": "Super weapon",
+  "length_m": 37.8,
+  "width_m": 32.8,
+  "height_m": 20.9,
+  "triangles": 6780,
+  "movable_parts": [
+   "Azimuth",
+   "Director"
+  ],
+  "glb": "models/Israel/glb/Israel_Super_IronBeamCitadel.glb",
+  "fbx": "models/Israel/fbx/Israel_Super_IronBeamCitadel.fbx"
+ },
+ {
+  "id": "Japan_Land_Type10",
+  "faction": "Japan",
+  "category": "Land",
+  "name": "Type 10",
+  "role": "Main battle tank",
+  "length_m": 9.9,
+  "width_m": 3.4,
+  "height_m": 4.2,
+  "triangles": 7760,
+  "movable_parts": [
+   "Turret",
+   "Barrel"
+  ],
+  "glb": "models/Japan/glb/Japan_Land_Type10.glb",
+  "fbx": "models/Japan/fbx/Japan_Land_Type10.fbx"
+ },
+ {
+  "id": "Japan_Land_Type16_MCV",
+  "faction": "Japan",
+  "category": "Land",
+  "name": "Type 16 MCV",
+  "role": "Wheeled gun carrier",
+  "length_m": 9.5,
+  "width_m": 3.1,
+  "height_m": 4.8,
+  "triangles": 6868,
+  "movable_parts": [
+   "Turret",
+   "Barrel"
+  ],
+  "glb": "models/Japan/glb/Japan_Land_Type16_MCV.glb",
+  "fbx": "models/Japan/fbx/Japan_Land_Type16_MCV.fbx"
+ },
+ {
+  "id": "Japan_Land_Type12_SSM",
+  "faction": "Japan",
+  "category": "Land",
+  "name": "Type 12 SSM",
+  "role": "Anti-ship missiles",
+  "length_m": 10.1,
+  "width_m": 3.1,
+  "height_m": 6.3,
+  "triangles": 5072,
+  "movable_parts": [
+   "Turret",
+   "Launcher"
+  ],
+  "glb": "models/Japan/glb/Japan_Land_Type12_SSM.glb",
+  "fbx": "models/Japan/fbx/Japan_Land_Type12_SSM.fbx"
+ },
+ {
+  "id": "Japan_Sea_Mogami",
+  "faction": "Japan",
+  "category": "Sea",
+  "name": "Mogami",
+  "role": "Stealth frigate",
+  "length_m": 133.0,
+  "width_m": 16.4,
+  "height_m": 42.3,
+  "triangles": 7820,
+  "movable_parts": [
+   "PropL",
+   "PropR",
+   "Gun1",
+   "Barrel1",
+   "CIWS1"
+  ],
+  "glb": "models/Japan/glb/Japan_Sea_Mogami.glb",
+  "fbx": "models/Japan/fbx/Japan_Sea_Mogami.fbx"
+ },
+ {
+  "id": "Japan_Sea_IzumoCarrier",
+  "faction": "Japan",
+  "category": "Sea",
+  "name": "Izumo",
+  "role": "Light carrier",
+  "length_m": 248.0,
+  "width_m": 47.6,
+  "height_m": 55.8,
+  "triangles": 10792,
+  "movable_parts": [
+   "PropL",
+   "PropR",
+   "Radar1",
+   "CIWS1",
+   "CIWS2",
+   "CIWS3"
+  ],
+  "glb": "models/Japan/glb/Japan_Sea_IzumoCarrier.glb",
+  "fbx": "models/Japan/fbx/Japan_Sea_IzumoCarrier.fbx"
+ },
+ {
+  "id": "Japan_Air_F2",
+  "faction": "Japan",
+  "category": "Air",
+  "name": "Mitsubishi F-2",
+  "role": "Strike fighter",
+  "length_m": 15.9,
+  "width_m": 11.1,
+  "height_m": 5.4,
+  "triangles": 2272,
+  "movable_parts": [],
+  "glb": "models/Japan/glb/Japan_Air_F2.glb",
+  "fbx": "models/Japan/fbx/Japan_Air_F2.fbx"
+ },
+ {
+  "id": "Japan_Air_V22_Osprey",
+  "faction": "Japan",
+  "category": "Air",
+  "name": "V-22 Osprey",
+  "role": "Tiltrotor transport",
+  "length_m": 16.8,
+  "width_m": 15.2,
+  "height_m": 7.7,
+  "triangles": 2624,
+  "movable_parts": [
+   "NacelleL",
+   "ProprotorL",
+   "NacelleR",
+   "ProprotorR"
+  ],
+  "glb": "models/Japan/glb/Japan_Air_V22_Osprey.glb",
+  "fbx": "models/Japan/fbx/Japan_Air_V22_Osprey.fbx"
+ },
+ {
+  "id": "Japan_Super_RailgunBattery",
+  "faction": "Japan",
+  "category": "Super",
+  "name": "Railgun Battery",
+  "role": "Super weapon",
+  "length_m": 46.5,
+  "width_m": 36.9,
+  "height_m": 19.4,
+  "triangles": 9480,
+  "movable_parts": [
+   "Turret",
+   "Barrel"
+  ],
+  "glb": "models/Japan/glb/Japan_Super_RailgunBattery.glb",
+  "fbx": "models/Japan/fbx/Japan_Super_RailgunBattery.fbx"
+ },
+ {
+  "id": "NKorea_Land_Chonma20",
+  "faction": "North Korea",
+  "category": "Land",
+  "name": "Chonma-20",
+  "role": "Main battle tank",
+  "length_m": 9.9,
+  "width_m": 3.7,
+  "height_m": 4.2,
+  "triangles": 9136,
+  "movable_parts": [
+   "Turret",
+   "ATGM",
+   "Barrel"
+  ],
+  "glb": "models/NKorea/glb/NKorea_Land_Chonma20.glb",
+  "fbx": "models/NKorea/fbx/NKorea_Land_Chonma20.fbx"
+ },
+ {
+  "id": "NKorea_Land_Koksan170",
+  "faction": "North Korea",
+  "category": "Land",
+  "name": "Koksan 170 mm",
+  "role": "Siege artillery",
+  "length_m": 12.1,
+  "width_m": 3.2,
+  "height_m": 5.3,
+  "triangles": 7156,
+  "movable_parts": [
+   "Turret",
+   "Barrel"
+  ],
+  "glb": "models/NKorea/glb/NKorea_Land_Koksan170.glb",
+  "fbx": "models/NKorea/fbx/NKorea_Land_Koksan170.fbx"
+ },
+ {
+  "id": "NKorea_Land_KN25_600mm",
+  "faction": "North Korea",
+  "category": "Land",
+  "name": "KN-25 600 mm",
+  "role": "Heavy rockets",
+  "length_m": 12.6,
+  "width_m": 3.6,
+  "height_m": 7.7,
+  "triangles": 6400,
+  "movable_parts": [
+   "Launcher"
+  ],
+  "glb": "models/NKorea/glb/NKorea_Land_KN25_600mm.glb",
+  "fbx": "models/NKorea/fbx/NKorea_Land_KN25_600mm.fbx"
+ },
+ {
+  "id": "NKorea_Sea_ChoeHyon",
+  "faction": "North Korea",
+  "category": "Sea",
+  "name": "Choe Hyon",
+  "role": "Destroyer",
+  "length_m": 145.0,
+  "width_m": 17.0,
+  "height_m": 43.2,
+  "triangles": 13096,
+  "movable_parts": [
+   "PropL",
+   "PropR",
+   "Gun1",
+   "Barrel1",
+   "Radar1",
+   "CIWS1",
+   "CIWS4",
+   "CIWS2"
+  ],
+  "glb": "models/NKorea/glb/NKorea_Sea_ChoeHyon.glb",
+  "fbx": "models/NKorea/fbx/NKorea_Sea_ChoeHyon.fbx"
+ },
+ {
+  "id": "NKorea_Sea_HeroKimKunOk",
+  "faction": "North Korea",
+  "category": "Sea",
+  "name": "Hero Kim Kun Ok",
+  "role": "Missile submarine",
+  "length_m": 77.6,
+  "width_m": 10.9,
+  "height_m": 17.1,
+  "triangles": 2344,
+  "movable_parts": [
+   "Prop"
+  ],
+  "glb": "models/NKorea/glb/NKorea_Sea_HeroKimKunOk.glb",
+  "fbx": "models/NKorea/fbx/NKorea_Sea_HeroKimKunOk.fbx"
+ },
+ {
+  "id": "NKorea_Air_MiG29",
+  "faction": "North Korea",
+  "category": "Air",
+  "name": "MiG-29",
+  "role": "Fighter",
+  "length_m": 18.1,
+  "width_m": 11.4,
+  "height_m": 4.5,
+  "triangles": 2824,
+  "movable_parts": [],
+  "glb": "models/NKorea/glb/NKorea_Air_MiG29.glb",
+  "fbx": "models/NKorea/fbx/NKorea_Air_MiG29.fbx"
+ },
+ {
+  "id": "NKorea_Air_An2",
+  "faction": "North Korea",
+  "category": "Air",
+  "name": "An-2 Colt",
+  "role": "Low-altitude raider",
+  "length_m": 14.7,
+  "width_m": 18.0,
+  "height_m": 5.1,
+  "triangles": 3724,
+  "movable_parts": [
+   "Prop"
+  ],
+  "glb": "models/NKorea/glb/NKorea_Air_An2.glb",
+  "fbx": "models/NKorea/fbx/NKorea_Air_An2.fbx"
+ },
+ {
+  "id": "NKorea_Super_Hwasong17",
+  "faction": "North Korea",
+  "category": "Super",
+  "name": "Hwasong-17",
+  "role": "Super weapon",
+  "length_m": 40.9,
+  "width_m": 25.9,
+  "height_m": 28.0,
+  "triangles": 11636,
+  "movable_parts": [
+   "Erector",
+   "Missile"
+  ],
+  "glb": "models/NKorea/glb/NKorea_Super_Hwasong17.glb",
+  "fbx": "models/NKorea/fbx/NKorea_Super_Hwasong17.fbx"
+ },
+ {
+  "id": "China_Land_Type99A",
+  "faction": "China",
+  "category": "Land",
+  "name": "Type 99A",
+  "role": "Main battle tank",
+  "length_m": 10.3,
+  "width_m": 3.8,
+  "height_m": 4.2,
+  "triangles": 8112,
+  "movable_parts": [
+   "Turret",
+   "Barrel"
+  ],
+  "glb": "models/China/glb/China_Land_Type99A.glb",
+  "fbx": "models/China/fbx/China_Land_Type99A.fbx"
+ },
+ {
+  "id": "China_Land_PHL16",
+  "faction": "China",
+  "category": "Land",
+  "name": "PHL-16",
+  "role": "Rocket artillery",
+  "length_m": 12.0,
+  "width_m": 3.5,
+  "height_m": 7.3,
+  "triangles": 5220,
+  "movable_parts": [
+   "Turret",
+   "Launcher"
+  ],
+  "glb": "models/China/glb/China_Land_PHL16.glb",
+  "fbx": "models/China/fbx/China_Land_PHL16.fbx"
+ },
+ {
+  "id": "China_Land_PGL625",
+  "faction": "China",
+  "category": "Land",
+  "name": "PGL-625",
+  "role": "Mobile anti-air",
+  "length_m": 8.0,
+  "width_m": 3.2,
+  "height_m": 4.1,
+  "triangles": 6452,
+  "movable_parts": [
+   "Turret",
+   "Radar",
+   "Weapons"
+  ],
+  "glb": "models/China/glb/China_Land_PGL625.glb",
+  "fbx": "models/China/fbx/China_Land_PGL625.fbx"
+ },
+ {
+  "id": "China_Sea_Type055",
+  "faction": "China",
+  "category": "Sea",
+  "name": "Type 055",
+  "role": "Destroyer",
+  "length_m": 180.0,
+  "width_m": 21.0,
+  "height_m": 48.4,
+  "triangles": 14356,
+  "movable_parts": [
+   "PropL",
+   "PropR",
+   "Gun1",
+   "Barrel1",
+   "CIWS1",
+   "Radar1",
+   "CIWS2"
+  ],
+  "glb": "models/China/glb/China_Sea_Type055.glb",
+  "fbx": "models/China/fbx/China_Sea_Type055.fbx"
+ },
+ {
+  "id": "China_Sea_FujianCarrier",
+  "faction": "China",
+  "category": "Sea",
+  "name": "Fujian",
+  "role": "Supercarrier",
+  "length_m": 314.0,
+  "width_m": 79.1,
+  "height_m": 65.9,
+  "triangles": 8248,
+  "movable_parts": [
+   "PropL",
+   "PropR",
+   "Radar1",
+   "CIWS1",
+   "CIWS2",
+   "CIWS3"
+  ],
+  "glb": "models/China/glb/China_Sea_FujianCarrier.glb",
+  "fbx": "models/China/fbx/China_Sea_FujianCarrier.fbx"
+ },
+ {
+  "id": "China_Air_J20",
+  "faction": "China",
+  "category": "Air",
+  "name": "J-20",
+  "role": "Stealth fighter",
+  "length_m": 19.1,
+  "width_m": 13.2,
+  "height_m": 4.1,
+  "triangles": 1500,
+  "movable_parts": [],
+  "glb": "models/China/glb/China_Air_J20.glb",
+  "fbx": "models/China/fbx/China_Air_J20.fbx"
+ },
+ {
+  "id": "China_Air_GJ11",
+  "faction": "China",
+  "category": "Air",
+  "name": "GJ-11 Sharp Sword",
+  "role": "Stealth drone",
+  "length_m": 9.8,
+  "width_m": 14.0,
+  "height_m": 1.4,
+  "triangles": 832,
+  "movable_parts": [],
+  "glb": "models/China/glb/China_Air_GJ11.glb",
+  "fbx": "models/China/fbx/China_Air_GJ11.fbx"
+ },
+ {
+  "id": "China_Super_HurricaneHPM",
+  "faction": "China",
+  "category": "Super",
+  "name": "Hurricane Array",
+  "role": "Super weapon",
+  "length_m": 36.9,
+  "width_m": 36.9,
+  "height_m": 20.3,
+  "triangles": 8088,
+  "movable_parts": [
+   "Azimuth",
+   "Array"
+  ],
+  "glb": "models/China/glb/China_Super_HurricaneHPM.glb",
+  "fbx": "models/China/fbx/China_Super_HurricaneHPM.fbx"
+ }
+]
